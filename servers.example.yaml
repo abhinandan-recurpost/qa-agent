@@ -1,0 +1,8 @@
+# Copy this file to servers.yaml and replace these URLs with approved environments.
+servers:
+  - name: staging
+    url: https://staging.example.com
+    kind: staging
+  - name: production
+    url: https://app.example.com
+    kind: live

@@ -1,0 +1,5 @@
+claude-agent-sdk
+pytest
+pytest-playwright
+pyyaml
+axe-playwright-python

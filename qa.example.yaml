@@ -1,0 +1,17 @@
+# Copy to qa.yaml. Do not put credentials in this file.
+ticket:
+  type: feature
+  ref: PAY-142
+  text: Validate saved-card checkout for a registered user.
+  # Or use: text_file: ticket-description.md
+users:
+  - label: buyer
+    username_env: QA_USER1_NAME
+    password_env: QA_USER1_PASSWORD
+    role: customer
+servers:
+  verify: staging
+  # repro: staging  # Required for bug tickets.
+headed: false
+max_agents: 3
+allow_live_writes: false

@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+servers.yaml
+qa.yaml
+.env
+qa_workspace/
+qa_runs/
+tests/_tmp/
+test-results/
+playwright-report/
